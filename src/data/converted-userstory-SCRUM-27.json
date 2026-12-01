@@ -1,0 +1,33 @@
+[
+  {
+    "key": "SCRUM-27",
+    "storyId": "SCRUM-27",
+    "summary": "Secretary Dashboard Doctor Calender",
+    "description": "As a user, I want to secretary dashboard doctor calender so that the related functionality works as expected.",
+    "issueType": "Story",
+    "status": {
+      "name": "To Do"
+    },
+    "priority": {
+      "name": "None"
+    },
+    "assignee": null,
+    "reporter": {
+      "displayName": "Ramya Sekar"
+    },
+    "created": "2026-10-15T13:01:24.544+0530",
+    "updated": "2026-10-15T13:01:24.612+0530",
+    "components": [],
+    "labels": [],
+    "fixVersions": [],
+    "storyPoints": null,
+    "acceptanceCriteria": "",
+    "url": "https://ramya07july.atlassian.net/browse/SCRUM-27",
+    "sourceType": "jira",
+    "jiraMetadata": {
+      "projectKey": "SCRUM",
+      "jiraBaseUrl": "https://ramya07july.atlassian.net",
+      "fetchedAt": "2026-12-01T11:05:55.636Z"
+    }
+  }
+]

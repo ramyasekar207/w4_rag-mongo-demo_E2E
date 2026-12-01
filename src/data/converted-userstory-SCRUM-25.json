@@ -1,0 +1,33 @@
+[
+  {
+    "key": "SCRUM-25",
+    "storyId": "SCRUM-25",
+    "summary": "Employee Profile Basic Details",
+    "description": "As a user, I want to employee profile basic details so that the related functionality works as expected.",
+    "issueType": "Bug",
+    "status": {
+      "name": "To Do"
+    },
+    "priority": {
+      "name": "None"
+    },
+    "assignee": null,
+    "reporter": {
+      "displayName": "Ramya Sekar"
+    },
+    "created": "2026-10-15T13:01:23.021+0530",
+    "updated": "2026-11-16T18:41:12.727+0530",
+    "components": [],
+    "labels": [],
+    "fixVersions": [],
+    "storyPoints": null,
+    "acceptanceCriteria": "",
+    "url": "https://ramya07july.atlassian.net/browse/SCRUM-25",
+    "sourceType": "jira",
+    "jiraMetadata": {
+      "projectKey": "SCRUM",
+      "jiraBaseUrl": "https://ramya07july.atlassian.net",
+      "fetchedAt": "2026-12-01T08:49:01.025Z"
+    }
+  }
+]

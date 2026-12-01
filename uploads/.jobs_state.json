@@ -1,0 +1,83 @@
+{
+  "job-1796114977575-bzyfdjtqb": {
+    "id": "job-1796114977575-bzyfdjtqb",
+    "files": [
+      "converted-userstory-SCRUM-25.json"
+    ],
+    "status": "completed",
+    "progress": 1,
+    "total": 1,
+    "results": [
+      {
+        "file": "converted-userstory-SCRUM-25.json",
+        "status": "completed",
+        "inserted": 1,
+        "failed": 0,
+        "output": "Processed 1 items: 1 inserted, 0 failed"
+      }
+    ],
+    "startTime": "2026-12-01T08:49:37.575Z",
+    "currentFile": "converted-userstory-SCRUM-25.json",
+    "message": "Successfully processed 1 items across 1 file(s)!",
+    "progressPercent": 100,
+    "endTime": "2026-12-01T08:49:41.523Z",
+    "totalInserted": 1,
+    "totalFailed": 0,
+    "totalCost": 0.0000016200000000000002,
+    "totalTokens": 81
+  },
+  "job-1796120255616-fa2upw3nq": {
+    "id": "job-1796120255616-fa2upw3nq",
+    "files": [
+      "converted-userstory-SCRUM-26.json"
+    ],
+    "status": "completed",
+    "progress": 1,
+    "total": 1,
+    "results": [
+      {
+        "file": "converted-userstory-SCRUM-26.json",
+        "status": "completed",
+        "inserted": 1,
+        "failed": 0,
+        "output": "Processed 1 items: 1 inserted, 0 failed"
+      }
+    ],
+    "startTime": "2026-12-01T10:17:35.616Z",
+    "currentFile": "converted-userstory-SCRUM-26.json",
+    "message": "Successfully processed 1 items across 1 file(s)!",
+    "progressPercent": 100,
+    "endTime": "2026-12-01T10:17:38.834Z",
+    "totalInserted": 1,
+    "totalFailed": 0,
+    "totalCost": 0.0000016200000000000002,
+    "totalTokens": 81
+  },
+  "job-1796123362862-8t5uv8ej0": {
+    "id": "job-1796123362862-8t5uv8ej0",
+    "files": [
+      "converted-userstory-SCRUM-27.json"
+    ],
+    "status": "completed",
+    "progress": 1,
+    "total": 1,
+    "results": [
+      {
+        "file": "converted-userstory-SCRUM-27.json",
+        "status": "completed",
+        "inserted": 1,
+        "failed": 0,
+        "output": "Processed 1 items: 1 inserted, 0 failed"
+      }
+    ],
+    "startTime": "2026-12-01T11:09:22.862Z",
+    "currentFile": "converted-userstory-SCRUM-27.json",
+    "message": "Successfully processed 1 items across 1 file(s)!",
+    "progressPercent": 100,
+    "endTime": "2026-12-01T11:09:26.773Z",
+    "totalInserted": 1,
+    "totalFailed": 0,
+    "totalCost": 0.00000166,
+    "totalTokens": 83
+  }
+}

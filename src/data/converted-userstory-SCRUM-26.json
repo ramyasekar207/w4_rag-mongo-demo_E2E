@@ -1,0 +1,33 @@
+[
+  {
+    "key": "SCRUM-26",
+    "storyId": "SCRUM-26",
+    "summary": "Masters Others Approval Setup",
+    "description": "As a user, I want to masters others approval setup so that the related functionality works as expected.",
+    "issueType": "Story",
+    "status": {
+      "name": "To Do"
+    },
+    "priority": {
+      "name": "None"
+    },
+    "assignee": null,
+    "reporter": {
+      "displayName": "Ramya Sekar"
+    },
+    "created": "2026-10-15T13:01:23.805+0530",
+    "updated": "2026-10-15T13:01:23.896+0530",
+    "components": [],
+    "labels": [],
+    "fixVersions": [],
+    "storyPoints": null,
+    "acceptanceCriteria": "",
+    "url": "https://ramya07july.atlassian.net/browse/SCRUM-26",
+    "sourceType": "jira",
+    "jiraMetadata": {
+      "projectKey": "SCRUM",
+      "jiraBaseUrl": "https://ramya07july.atlassian.net",
+      "fetchedAt": "2026-12-01T10:17:19.601Z"
+    }
+  }
+]
